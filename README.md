@@ -1,5 +1,23 @@
-# Reconnaissance-Detection-in-SecurityOnion-SOC-Lab
-This lab demonstrates end‑to‑end visibility of network reconnaissance activity between a Kali attacker and an Active Directory server within a Security Onion 2.4 environment. The goal was to validate IDS/IPS detection and Zeek metadata correlation.
+# Security Onion 2.4 Deployment & Network Detection Validation
+
+## Project Overview
+
+This project was part of my initial Security Onion 2.4
+deployment and configuration in my DCT CyberLab.
+
+My objective was to validate network traffic visibility,
+IDS detection capabilities, and security event collection.
+
+I simulated basic reconnaissance activities using Kali
+Linux against a Windows Active Directory server.
+
+Using Suricata alerts and Zeek network metadata,
+I verified that Security Onion could capture and
+detect the simulated network activity.
+
+This exercise helped me establish a functional
+security monitoring environment for more advanced
+SOC investigations and attack chain simulations.
 
 ### 1. Lab Architecture
 
